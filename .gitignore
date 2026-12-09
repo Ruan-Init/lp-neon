@@ -1,0 +1,9 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Dependências
+node_modules/
+
+# Logs
+*.log
